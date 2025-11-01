@@ -23,7 +23,7 @@ Line: 7 Column 7: Failed to match uses-step: Line: 10 Column 16: Unknown Variabl
 ## Reproduction Steps
 
 1. Install `act` (tested with version 0.2.82)
-2. Initialize as git repository: `git init`
+2. Initialize git repository: `git init && git add . && git commit -m "init"`
 3. From this directory, run:
    ```bash
    act workflow_dispatch -W .github/workflows/test.yml -j test
