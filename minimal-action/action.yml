@@ -1,0 +1,10 @@
+name: Minimal Composite Action
+description: Minimal reproduction of act parsing issue
+
+runs:
+  using: composite
+  steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      with:
+        token: ${{ secrets.GITHUB_TOKEN }}
